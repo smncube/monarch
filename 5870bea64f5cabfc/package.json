@@ -1,0 +1,14 @@
+{
+  "name": "5870bea64f5cabfc",
+  "main": "5870bea64f5cabfc@303.js",
+  "version": "303.0.0",
+  "homepage": "https://observablehq.com/d/5870bea64f5cabfc",
+  "author": {
+    "name": "Sethu Mncube",
+    "url": "https://observablehq.com/@sethu-mncube"
+  },
+  "type": "module",
+  "peerDependencies": {
+    "@observablehq/runtime": "4 - 5"
+  }
+}
